@@ -1,5 +1,5 @@
 # 💫 About Me:
-# 👨‍💻 I'm Rohit Kumar<br><br>- 🎓 3rd Year B.Tech CSE Student<br>- 💻 Passionate about Web Development & Software Engineering<br>- 🌱 Currently learning: DSA, React, Node.js, MongoDB (update with your skills)<br>- 🔭 Working on: personal projects & internship-ready skills<br>- 🤝 Open to: Internships | Collaborations | Projects | Open Source<br>- 📌 Goal: Become a full-stack developer and contribute to real-world software<br><br>📩 Email: kumarrohit83425@gmail.com  <br>🌐 Portfolio : https://vercel.com/rohitkumar2531s-projects/my-portfolio/5RxPeqC6Lj77hLhFGgryeSVUJnK2 <br>
+# 👨‍💻 I'm Rohit Kumar<br><br>- 🎓 3rd Year B.Tech CSE Student<br>- 💻 Passionate about Web Development & Software Engineering<br>- 🌱 Currently learning: DSA, React, Node.js, MongoDB (update with your skills)<br>- 🔭 Working on: personal projects & internship-ready skills<br>- 🤝 Open to: Internships | Collaborations | Projects | Open Source<br>- 📌 Goal: Become a full-stack developer and contribute to real-world software<br><br>📩 Email: kumarrohit83425@gmail.com  <br>🌐 Portfolio : [https://vercel.com/rohitkumar2531s-projects/my-portfolio/5RxPeqC6Lj77hLhFGgryeSVUJnK2](https://my-portfolio-rohitkumar2531s-projects.vercel.app/) <br>
 
 
 # 💻 Tech Stack:
